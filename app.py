@@ -10,8 +10,9 @@ import streamlit as st
 
 from utils import COLORES, ETIQUETAS, NOMBRES_MODELO, RAIZ, VARIABLES, Modelos
 
-# Completar cuando estén publicados
-ENLACES = {"Video de sustentación": "", "Código en GitHub": "", "Notebook": ""}
+# Los enlaces vacíos no se muestran
+ENLACES = {"Video de sustentación": "", "Código en GitHub": "https://github.com/jhonh0217/olist-crm-ia",
+           "Notebook": "https://github.com/jhonh0217/olist-crm-ia/blob/main/ACA1_Olist_Insatisfaccion.ipynb"}
 
 st.set_page_config(page_title="OLIST CRM IA", page_icon=":material/radar:", layout="wide")
 
@@ -61,7 +62,7 @@ MET = meta["metricas"]
 
 st.html("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@800&display=swap');
-.block-container {padding-top: 1.4rem; max-width: 1280px}
+.block-container {padding-top: 4.6rem; max-width: 1280px}
 h3 {font-size: 1.15rem !important; padding-top: 0 !important}
 /* Encabezado */
 .marca small {display: block; color: #b9c9ee; font-size: .82rem; margin-top: 4px}
